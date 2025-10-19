@@ -41,13 +41,7 @@ You have two options:
 
 #### Option A: Environment Variable (Recommended)
 
-Create a `.env` file in the project directory:
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env` and add your API key:
+Create a `.env` file in the project directory and add your API key:
 
 ```
 TMDB_API_KEY=your_actual_api_key_here
